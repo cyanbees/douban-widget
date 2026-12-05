@@ -1,59 +1,9 @@
 {
   "doulistId": "coming_soon",
   "title": "即将上映",
-  "updatedAt": "2026-12-04T12:42:41.582Z",
-  "count": 23,
+  "updatedAt": "2026-12-05T05:48:08.556Z",
+  "count": 18,
   "items": [
-    {
-      "doubanId": 36618556,
-      "tmdbId": 1195803,
-      "title": "编个丈夫",
-      "releaseDate": "2026-12-05",
-      "genres": "剧情 / 爱情 / 奇幻",
-      "region": "美国 / 英国",
-      "wishCount": 11824,
-      "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg"
-    },
-    {
-      "doubanId": 36208896,
-      "tmdbId": 1071640,
-      "title": "火拼",
-      "releaseDate": "2026-12-05",
-      "genres": "动作 / 犯罪",
-      "region": "中国香港 / 中国大陆",
-      "wishCount": 1850,
-      "posterPath": "https://image.tmdb.org/t/p/w500/xqu6u29ToxZos0PojcgXy2hEx9b.jpg"
-    },
-    {
-      "doubanId": 36494168,
-      "tmdbId": 1335881,
-      "title": "喜欢了你一整个青春",
-      "releaseDate": "2026-12-05",
-      "genres": "剧情 / 爱情",
-      "region": "中国台湾",
-      "wishCount": 1506,
-      "posterPath": "https://image.tmdb.org/t/p/w500/zyJ1a6kY4VatxhwBOOmxKurCwKv.jpg"
-    },
-    {
-      "doubanId": 35115882,
-      "tmdbId": 1546991,
-      "title": "请不走的门神",
-      "releaseDate": "2026-12-05",
-      "genres": "剧情 / 家庭",
-      "region": "中国大陆 / 中国香港",
-      "wishCount": 988,
-      "posterPath": "https://image.tmdb.org/t/p/w500/44oNqC16lky6IU4DJyXTML6RV2O.jpg"
-    },
-    {
-      "doubanId": 35496649,
-      "tmdbId": 1839745,
-      "title": "西游记之真假美猴王",
-      "releaseDate": "2026-12-05",
-      "genres": "动画 / 奇幻 / 冒险",
-      "region": "中国大陆",
-      "wishCount": 807,
-      "posterPath": "https://image.tmdb.org/t/p/w500/oyaHMf2MuIwr6aVWIF9FLCEqDxq.jpg"
-    },
     {
       "doubanId": 35524329,
       "tmdbId": 1165366,
@@ -61,7 +11,7 @@
       "releaseDate": "2026-12-11",
       "genres": "剧情 / 传记 / 历史",
       "region": "法国",
-      "wishCount": 4148,
+      "wishCount": 4362,
       "posterPath": "https://image.tmdb.org/t/p/w500/m5ZHHxx6g4AhSD30MIvibwhrPZ5.jpg"
     },
     {
@@ -71,7 +21,7 @@
       "releaseDate": "2026-12-12",
       "genres": "剧情 / 爱情",
       "region": "中国大陆",
-      "wishCount": 882,
+      "wishCount": 890,
       "posterPath": "https://image.tmdb.org/t/p/w500/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg"
     },
     {
@@ -81,7 +31,7 @@
       "releaseDate": "2026-12-12",
       "genres": "历史 / 动画 / 冒险",
       "region": "中国大陆",
-      "wishCount": 63,
+      "wishCount": 67,
       "posterPath": "https://image.tmdb.org/t/p/w500/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg"
     },
     {
@@ -91,7 +41,7 @@
       "releaseDate": "2026-12-12",
       "genres": "纪录片",
       "region": "中国大陆",
-      "wishCount": 19,
+      "wishCount": 21,
       "posterPath": "https://image.tmdb.org/t/p/w500/6pNq85EPnReQq00GCGQ7BJs4Liu.jpg"
     },
     {
@@ -101,7 +51,7 @@
       "releaseDate": "2026-12-16",
       "genres": "动作 / 科幻 / 冒险",
       "region": "美国",
-      "wishCount": 104968,
+      "wishCount": 105721,
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg"
     },
     {
@@ -111,7 +61,7 @@
       "releaseDate": "2026-12-18",
       "genres": "剧情",
       "region": "中国大陆",
-      "wishCount": 169,
+      "wishCount": 182,
       "posterPath": "https://image.tmdb.org/t/p/w500/fkGu2J4DgjXCgx3dZv0lsKhUx9l.jpg"
     },
     {
@@ -121,7 +71,7 @@
       "releaseDate": "2026-12-18",
       "genres": "悬疑 / 惊悚 / 恐怖",
       "region": "中国大陆",
-      "wishCount": 43,
+      "wishCount": 45,
       "posterPath": "https://image.tmdb.org/t/p/w500/v0Et6zOM29t8wZ6djCSRo1r3AS5.jpg"
     },
     {
@@ -131,7 +81,7 @@
       "releaseDate": "2026-12-31",
       "genres": "剧情 / 动作 / 科幻",
       "region": "美国",
-      "wishCount": 88411,
+      "wishCount": 89023,
       "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg"
     },
     {
@@ -141,7 +91,7 @@
       "releaseDate": "2026-12-31",
       "genres": "喜剧 / 动作 / 动画",
       "region": "美国 / 芬兰",
-      "wishCount": 2918,
+      "wishCount": 2937,
       "posterPath": "https://image.tmdb.org/t/p/w500/99BuTG4IzbOeCDjoKuiR49LBzKF.jpg"
     },
     {
@@ -151,7 +101,7 @@
       "releaseDate": "2026-12-31",
       "genres": "纪录片 / 音乐",
       "region": "中国大陆 / 中国台湾",
-      "wishCount": 2182,
+      "wishCount": 2257,
       "posterPath": "https://image.tmdb.org/t/p/w500/lntfx7gLGb4pU6BZT7lEhdPxpFc.jpg"
     },
     {
@@ -161,7 +111,7 @@
       "releaseDate": "2026-12-31",
       "genres": "剧情 / 爱情",
       "region": "中国大陆",
-      "wishCount": 702,
+      "wishCount": 711,
       "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg"
     },
     {
@@ -171,7 +121,7 @@
       "releaseDate": "2026-12-31",
       "genres": "动作 / 犯罪",
       "region": "中国大陆",
-      "wishCount": 206,
+      "wishCount": 208,
       "posterPath": "https://image.tmdb.org/t/p/w500/jTJuePGMPTHbcGHaO1T7Llc2Rxt.jpg"
     },
     {
@@ -181,7 +131,7 @@
       "releaseDate": "2026-12-31",
       "genres": "剧情 / 喜剧 / 家庭",
       "region": "中国大陆 / 中国香港",
-      "wishCount": 90,
+      "wishCount": 107,
       "posterPath": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg"
     },
     {
@@ -191,7 +141,7 @@
       "releaseDate": "2027-01-09",
       "genres": "喜剧 / 动作 / 奇幻",
       "region": "美国",
-      "wishCount": 5930,
+      "wishCount": 6030,
       "posterPath": "https://image.tmdb.org/t/p/w500/wqCLv1kBlni2WJ8ukMc6zyPGzEf.jpg"
     },
     {
@@ -211,7 +161,7 @@
       "releaseDate": "2027-02-06",
       "genres": "科幻 / 冒险 / 灾难",
       "region": "中国大陆",
-      "wishCount": 105267,
+      "wishCount": 105321,
       "posterPath": "https://image.tmdb.org/t/p/w500/7pNAki9AIaJGhNFOs8ePTFI0lDc.jpg"
     },
     {
@@ -221,7 +171,7 @@
       "releaseDate": "2027-03-08",
       "genres": "剧情 / 纪录片",
       "region": "中国大陆",
-      "wishCount": 751,
+      "wishCount": 761,
       "posterPath": "https://image.tmdb.org/t/p/w500/r7MVwtPRgYuZYDsFZhfeV8YmrA0.jpg"
     },
     {
@@ -231,7 +181,7 @@
       "releaseDate": "2027-04-17",
       "genres": "剧情 / 犯罪",
       "region": "中国大陆",
-      "wishCount": 589,
+      "wishCount": 615,
       "posterPath": "https://image.tmdb.org/t/p/w500/7ozLufdNbE7CWstGqcKeBM5Qa2k.jpg"
     }
   ]
