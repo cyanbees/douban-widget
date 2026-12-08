@@ -1,8 +1,8 @@
 {
   "doulistId": "coming_soon",
   "title": "即将上映",
-  "updatedAt": "2026-12-07T05:55:33.101Z",
-  "count": 19,
+  "updatedAt": "2026-12-08T09:37:08.932Z",
+  "count": 24,
   "items": [
     {
       "doubanId": 35524329,
@@ -11,8 +11,18 @@
       "releaseDate": "2026-12-11",
       "genres": "剧情 / 传记 / 历史",
       "region": "法国",
-      "wishCount": 4806,
+      "wishCount": 5074,
       "posterPath": "https://image.tmdb.org/t/p/w500/m5ZHHxx6g4AhSD30MIvibwhrPZ5.jpg"
+    },
+    {
+      "doubanId": 36575404,
+      "tmdbId": 748681,
+      "title": "沧海琴声",
+      "releaseDate": "2026-12-12",
+      "genres": "动画",
+      "region": "西班牙 / 意大利",
+      "wishCount": 2418,
+      "posterPath": "https://image.tmdb.org/t/p/w500/cg6y09U0NFbB1ey0vKq13CBDuZ1.jpg"
     },
     {
       "doubanId": 37452950,
@@ -21,7 +31,7 @@
       "releaseDate": "2026-12-12",
       "genres": "剧情 / 爱情",
       "region": "中国大陆",
-      "wishCount": 914,
+      "wishCount": 964,
       "posterPath": "https://image.tmdb.org/t/p/w500/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg"
     },
     {
@@ -31,8 +41,8 @@
       "releaseDate": "2026-12-12",
       "genres": "纪录片 / 音乐",
       "region": "中国大陆",
-      "wishCount": 572,
-      "posterPath": "https://image.tmdb.org/t/p/w500/3isQVJJkqrcFFIs2vJTdakWl0p0.jpg"
+      "wishCount": 658,
+      "posterPath": "https://image.tmdb.org/t/p/w500/aUAtFq8A5L6gH4gP5YucbMHVv6.jpg"
     },
     {
       "doubanId": 38905091,
@@ -41,7 +51,7 @@
       "releaseDate": "2026-12-12",
       "genres": "历史 / 动画 / 冒险",
       "region": "中国大陆",
-      "wishCount": 89,
+      "wishCount": 98,
       "posterPath": "https://image.tmdb.org/t/p/w500/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg"
     },
     {
@@ -51,7 +61,7 @@
       "releaseDate": "2026-12-12",
       "genres": "纪录片",
       "region": "中国大陆",
-      "wishCount": 33,
+      "wishCount": 42,
       "posterPath": "https://image.tmdb.org/t/p/w500/6pNq85EPnReQq00GCGQ7BJs4Liu.jpg"
     },
     {
@@ -61,7 +71,7 @@
       "releaseDate": "2026-12-16",
       "genres": "动作 / 科幻 / 冒险",
       "region": "美国",
-      "wishCount": 107460,
+      "wishCount": 108297,
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg"
     },
     {
@@ -71,18 +81,18 @@
       "releaseDate": "2026-12-18",
       "genres": "剧情",
       "region": "中国大陆",
-      "wishCount": 209,
+      "wishCount": 225,
       "posterPath": "https://image.tmdb.org/t/p/w500/fkGu2J4DgjXCgx3dZv0lsKhUx9l.jpg"
     },
     {
       "doubanId": 37930778,
-      "tmdbId": 599975,
+      "tmdbId": 1863399,
       "title": "倒“忌”时",
       "releaseDate": "2026-12-18",
       "genres": "悬疑 / 惊悚 / 恐怖",
       "region": "中国大陆",
-      "wishCount": 52,
-      "posterPath": "https://image.tmdb.org/t/p/w500/v0Et6zOM29t8wZ6djCSRo1r3AS5.jpg"
+      "wishCount": 100,
+      "posterPath": "https://image.tmdb.org/t/p/w500/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg"
     },
     {
       "doubanId": 36787273,
@@ -91,7 +101,7 @@
       "releaseDate": "2026-12-31",
       "genres": "剧情 / 动作 / 科幻",
       "region": "美国",
-      "wishCount": 90750,
+      "wishCount": 91396,
       "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg"
     },
     {
@@ -101,7 +111,7 @@
       "releaseDate": "2026-12-31",
       "genres": "喜剧 / 动作 / 动画",
       "region": "美国 / 芬兰",
-      "wishCount": 3026,
+      "wishCount": 3073,
       "posterPath": "https://image.tmdb.org/t/p/w500/99BuTG4IzbOeCDjoKuiR49LBzKF.jpg"
     },
     {
@@ -111,8 +121,18 @@
       "releaseDate": "2026-12-31",
       "genres": "纪录片 / 音乐",
       "region": "中国大陆 / 中国台湾",
-      "wishCount": 2383,
+      "wishCount": 2456,
       "posterPath": "https://image.tmdb.org/t/p/w500/lntfx7gLGb4pU6BZT7lEhdPxpFc.jpg"
+    },
+    {
+      "doubanId": 37234528,
+      "tmdbId": 1866931,
+      "title": "见春天",
+      "releaseDate": "2026-12-31",
+      "genres": "剧情 / 爱情",
+      "region": "中国大陆",
+      "wishCount": 1443,
+      "posterPath": "https://image.tmdb.org/t/p/w500/7PMZ221WHpVf0lHakEY3Bao6yOm.jpg"
     },
     {
       "doubanId": 38443833,
@@ -121,7 +141,7 @@
       "releaseDate": "2026-12-31",
       "genres": "剧情 / 爱情",
       "region": "中国大陆",
-      "wishCount": 726,
+      "wishCount": 733,
       "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg"
     },
     {
@@ -131,7 +151,7 @@
       "releaseDate": "2026-12-31",
       "genres": "动作 / 犯罪",
       "region": "中国大陆",
-      "wishCount": 215,
+      "wishCount": 220,
       "posterPath": "https://image.tmdb.org/t/p/w500/jTJuePGMPTHbcGHaO1T7Llc2Rxt.jpg"
     },
     {
@@ -141,7 +161,7 @@
       "releaseDate": "2026-12-31",
       "genres": "剧情 / 喜剧 / 家庭",
       "region": "中国大陆 / 中国香港",
-      "wishCount": 125,
+      "wishCount": 128,
       "posterPath": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg"
     },
     {
@@ -151,8 +171,28 @@
       "releaseDate": "2027-01-09",
       "genres": "喜剧 / 动作 / 奇幻",
       "region": "美国",
-      "wishCount": 6259,
+      "wishCount": 6367,
       "posterPath": "https://image.tmdb.org/t/p/w500/wqCLv1kBlni2WJ8ukMc6zyPGzEf.jpg"
+    },
+    {
+      "doubanId": 37291768,
+      "tmdbId": 1866943,
+      "title": "少年歌行",
+      "releaseDate": "2027-01-15",
+      "genres": "剧情 / 动作 / 武侠",
+      "region": "中国大陆",
+      "wishCount": 272,
+      "posterPath": "https://image.tmdb.org/t/p/w500/cfGlXuYq51NSTiomsLgiIgyETEl.jpg"
+    },
+    {
+      "doubanId": 26787574,
+      "tmdbId": 406997,
+      "title": "奇迹男孩",
+      "releaseDate": "2027-01-16",
+      "genres": "剧情 / 儿童 / 家庭",
+      "region": "美国 / 中国香港",
+      "wishCount": 325647,
+      "posterPath": "https://image.tmdb.org/t/p/w500/zIcdHTMML8PSyrOQXFqASW3DOHj.jpg"
     },
     {
       "doubanId": 37522788,
@@ -161,7 +201,7 @@
       "releaseDate": "2027-01-19",
       "genres": "儿童 / 奇幻 / 家庭",
       "region": "中国大陆",
-      "wishCount": 64,
+      "wishCount": 69,
       "posterPath": "https://image.tmdb.org/t/p/w500/1kMyMnrYkzecrdwUaK4GGMHw3ac.jpg"
     },
     {
@@ -171,8 +211,18 @@
       "releaseDate": "2027-02-06",
       "genres": "科幻 / 冒险 / 灾难",
       "region": "中国大陆",
-      "wishCount": 105489,
+      "wishCount": 105582,
       "posterPath": "https://image.tmdb.org/t/p/w500/7pNAki9AIaJGhNFOs8ePTFI0lDc.jpg"
+    },
+    {
+      "doubanId": 38923466,
+      "tmdbId": 1788009,
+      "title": "熊出没·我们",
+      "releaseDate": "2027-02-06",
+      "genres": "喜剧 / 科幻 / 动画",
+      "region": "中国大陆",
+      "wishCount": 574,
+      "posterPath": "https://image.tmdb.org/t/p/w500/mUC74BICLHqA2m1JQlYaXrA1dx0.jpg"
     },
     {
       "doubanId": 38902954,
@@ -181,7 +231,7 @@
       "releaseDate": "2027-03-08",
       "genres": "剧情 / 纪录片",
       "region": "中国大陆",
-      "wishCount": 783,
+      "wishCount": 801,
       "posterPath": "https://image.tmdb.org/t/p/w500/r7MVwtPRgYuZYDsFZhfeV8YmrA0.jpg"
     },
     {
@@ -191,7 +241,7 @@
       "releaseDate": "2027-04-17",
       "genres": "剧情 / 犯罪",
       "region": "中国大陆",
-      "wishCount": 638,
+      "wishCount": 649,
       "posterPath": "https://image.tmdb.org/t/p/w500/7ozLufdNbE7CWstGqcKeBM5Qa2k.jpg"
     }
   ]
