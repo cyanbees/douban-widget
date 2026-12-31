@@ -1,109 +1,9 @@
 {
   "doulistId": "coming_soon",
   "title": "即将上映",
-  "updatedAt": "2026-12-30T04:45:00.370Z",
-  "count": 33,
+  "updatedAt": "2026-12-31T04:50:42.831Z",
+  "count": 25,
   "items": [
-    {
-      "doubanId": 36787273,
-      "tmdbId": 1170608,
-      "title": "沙丘3",
-      "releaseDate": "2026-12-31",
-      "genres": "剧情 / 动作 / 科幻",
-      "region": "美国",
-      "wishCount": 103863,
-      "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg"
-    },
-    {
-      "doubanId": 36311677,
-      "tmdbId": 1357301,
-      "title": "无名之辈：意义非凡",
-      "releaseDate": "2026-12-31",
-      "genres": "喜剧 / 犯罪",
-      "region": "中国大陆",
-      "wishCount": 28878,
-      "posterPath": "https://image.tmdb.org/t/p/w500/rJ7ERHJldGvTyXd4YpwBiQrQemn.jpg"
-    },
-    {
-      "doubanId": 37215145,
-      "tmdbId": 1424330,
-      "title": "林冲：风雪山神庙",
-      "releaseDate": "2026-12-31",
-      "genres": "剧情 / 动作 / 动画",
-      "region": "中国大陆",
-      "wishCount": 5232,
-      "posterPath": "https://image.tmdb.org/t/p/w500/lCq7uJGdWauEReP4CTHJg3gscnH.jpg"
-    },
-    {
-      "doubanId": 35060143,
-      "tmdbId": 1300926,
-      "title": "愤怒的小鸟3",
-      "releaseDate": "2026-12-31",
-      "genres": "喜剧 / 动作 / 动画",
-      "region": "美国 / 芬兰",
-      "wishCount": 3776,
-      "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg"
-    },
-    {
-      "doubanId": 39065432,
-      "tmdbId": 1858633,
-      "title": "五月天5525大电影：昨日重现",
-      "releaseDate": "2026-12-31",
-      "genres": "纪录片 / 音乐",
-      "region": "中国大陆 / 中国台湾",
-      "wishCount": 3581,
-      "posterPath": "https://image.tmdb.org/t/p/w500/lntfx7gLGb4pU6BZT7lEhdPxpFc.jpg"
-    },
-    {
-      "doubanId": 37234528,
-      "tmdbId": 1866931,
-      "title": "见春天",
-      "releaseDate": "2026-12-31",
-      "genres": "剧情 / 爱情",
-      "region": "中国大陆",
-      "wishCount": 2103,
-      "posterPath": "https://image.tmdb.org/t/p/w500/eTs3yPgNuD5wkjVuQhO4G1KngLM.jpg"
-    },
-    {
-      "doubanId": 38443833,
-      "tmdbId": 1710414,
-      "title": "活久久",
-      "releaseDate": "2026-12-31",
-      "genres": "剧情 / 爱情",
-      "region": "中国大陆",
-      "wishCount": 1167,
-      "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg"
-    },
-    {
-      "doubanId": 38412138,
-      "tmdbId": 1674632,
-      "title": "狼牙行动",
-      "releaseDate": "2026-12-31",
-      "genres": "动作 / 犯罪",
-      "region": "中国大陆",
-      "wishCount": 292,
-      "posterPath": "https://image.tmdb.org/t/p/w500/jTJuePGMPTHbcGHaO1T7Llc2Rxt.jpg"
-    },
-    {
-      "doubanId": 37469798,
-      "tmdbId": 1858780,
-      "title": "骗我一辈子",
-      "releaseDate": "2026-12-31",
-      "genres": "剧情 / 喜剧 / 家庭",
-      "region": "中国大陆 / 中国香港",
-      "wishCount": 270,
-      "posterPath": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg"
-    },
-    {
-      "doubanId": 37435646,
-      "tmdbId": 1892644,
-      "title": "花谢花又开",
-      "releaseDate": "2026-12-31",
-      "genres": "剧情",
-      "region": "中国大陆",
-      "wishCount": 93,
-      "posterPath": "https://image.tmdb.org/t/p/w500/d8ahWb7j4kPpVVW6bZt448JP8uf.jpg"
-    },
     {
       "doubanId": 38454421,
       "tmdbId": 1436168,
@@ -111,7 +11,7 @@
       "releaseDate": "2027-01-01",
       "genres": "动画 / 奇幻 / 冒险",
       "region": "中国大陆",
-      "wishCount": 90,
+      "wishCount": 99,
       "posterPath": "https://image.tmdb.org/t/p/w500/c9p7tngr37QJkzoAOaSjvpL94CY.jpg"
     },
     {
@@ -121,7 +21,7 @@
       "releaseDate": "2027-01-06",
       "genres": "纪录片",
       "region": "中国大陆",
-      "wishCount": 192,
+      "wishCount": 240,
       "posterPath": "https://image.tmdb.org/t/p/w500/2hEYzCOLQdbm1x73Kf5BRoBUaLR.jpg"
     },
     {
@@ -131,7 +31,7 @@
       "releaseDate": "2027-01-08",
       "genres": "剧情",
       "region": "中国大陆 / 中国香港",
-      "wishCount": 10210,
+      "wishCount": 10326,
       "posterPath": "https://image.tmdb.org/t/p/w500/p3SfKD2KCQFSevpxLlQk5uY0AEP.jpg"
     },
     {
@@ -141,8 +41,18 @@
       "releaseDate": "2027-01-08",
       "genres": "动作 / 科幻 / 动画",
       "region": "中国大陆",
-      "wishCount": 1176,
+      "wishCount": 1192,
       "posterPath": "https://image.tmdb.org/t/p/w500/kCx1vs8jb4JKoDctFO3WiLvwWLt.jpg"
+    },
+    {
+      "doubanId": 39055459,
+      "tmdbId": 1893255,
+      "title": "听 风在耳后",
+      "releaseDate": "2027-01-08",
+      "genres": "动画 / 运动",
+      "region": "中国大陆",
+      "wishCount": 15,
+      "posterPath": "https://image.tmdb.org/t/p/w500/exStnyJ3yKfG0rlhUoFtrgrxzi9.jpg"
     },
     {
       "doubanId": 34927979,
@@ -151,7 +61,7 @@
       "releaseDate": "2027-01-09",
       "genres": "喜剧 / 动作 / 奇幻",
       "region": "美国",
-      "wishCount": 7968,
+      "wishCount": 8029,
       "posterPath": "https://image.tmdb.org/t/p/w500/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg"
     },
     {
@@ -161,7 +71,7 @@
       "releaseDate": "2027-01-09",
       "genres": "儿童 / 动画 / 冒险",
       "region": "德国 / 西班牙",
-      "wishCount": 9,
+      "wishCount": 22,
       "posterPath": "https://image.tmdb.org/t/p/w500/tBmiOmyae0dZWYZCRIASKnk4r3M.jpg"
     },
     {
@@ -171,7 +81,7 @@
       "releaseDate": "2027-01-13",
       "genres": "剧情 / 爱情 / 惊悚",
       "region": "美国",
-      "wishCount": 56201,
+      "wishCount": 56259,
       "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg"
     },
     {
@@ -181,7 +91,7 @@
       "releaseDate": "2027-01-14",
       "genres": "剧情 / 爱情 / 惊悚",
       "region": "美国",
-      "wishCount": 34237,
+      "wishCount": 34252,
       "posterPath": "https://image.tmdb.org/t/p/w500/vbe6RYcew9zbIe2EPADygGwWs7B.jpg"
     },
     {
@@ -191,7 +101,7 @@
       "releaseDate": "2027-01-15",
       "genres": "剧情 / 爱情 / 惊悚",
       "region": "美国",
-      "wishCount": 30954,
+      "wishCount": 30969,
       "posterPath": "https://image.tmdb.org/t/p/w500/vOYLucRjpDz1FH2a0hewBCPTDrV.jpg"
     },
     {
@@ -201,8 +111,8 @@
       "releaseDate": "2027-01-15",
       "genres": "剧情 / 犯罪 / 悬疑",
       "region": "中国台湾",
-      "wishCount": 2133,
-      "posterPath": "https://image.tmdb.org/t/p/w500/2wIbCkWKoNXpWeLaqQCNM97G92N.jpg"
+      "wishCount": 2288,
+      "posterPath": "https://image.tmdb.org/t/p/w500/ksCzZlbiHEPZhiJAAlMNiRgMmId.jpg"
     },
     {
       "doubanId": 37113722,
@@ -211,7 +121,7 @@
       "releaseDate": "2027-01-15",
       "genres": "动作 / 犯罪 / 惊悚",
       "region": "英国",
-      "wishCount": 2120,
+      "wishCount": 2183,
       "posterPath": "https://image.tmdb.org/t/p/w500/kjMXq11Ng4VoUthyPL6OJufRSra.jpg"
     },
     {
@@ -221,7 +131,7 @@
       "releaseDate": "2027-01-15",
       "genres": "剧情 / 动作 / 武侠",
       "region": "中国大陆",
-      "wishCount": 591,
+      "wishCount": 602,
       "posterPath": "https://image.tmdb.org/t/p/w500/cfGlXuYq51NSTiomsLgiIgyETEl.jpg"
     },
     {
@@ -231,7 +141,7 @@
       "releaseDate": "2027-01-15",
       "genres": "剧情 / 运动",
       "region": "英国 / 西班牙",
-      "wishCount": 143,
+      "wishCount": 174,
       "posterPath": "https://image.tmdb.org/t/p/w500/vz6Pujq2D3srEH2ynQPYCUR7XBd.jpg"
     },
     {
@@ -241,7 +151,7 @@
       "releaseDate": "2027-01-16",
       "genres": "剧情 / 儿童 / 家庭",
       "region": "美国 / 中国香港",
-      "wishCount": 326776,
+      "wishCount": 326822,
       "posterPath": "https://image.tmdb.org/t/p/w500/zIcdHTMML8PSyrOQXFqASW3DOHj.jpg"
     },
     {
@@ -251,7 +161,7 @@
       "releaseDate": "2027-01-19",
       "genres": "儿童 / 奇幻 / 家庭",
       "region": "中国大陆",
-      "wishCount": 121,
+      "wishCount": 124,
       "posterPath": "https://image.tmdb.org/t/p/w500/1kMyMnrYkzecrdwUaK4GGMHw3ac.jpg"
     },
     {
@@ -261,7 +171,7 @@
       "releaseDate": "2027-01-21",
       "genres": "剧情 / 爱情 / 惊悚",
       "region": "美国",
-      "wishCount": 28148,
+      "wishCount": 28164,
       "posterPath": "https://image.tmdb.org/t/p/w500/lKqnD6PxYiACOWniWhL9HMqrtYc.jpg"
     },
     {
@@ -271,8 +181,18 @@
       "releaseDate": "2027-01-22",
       "genres": "剧情 / 爱情 / 惊悚",
       "region": "美国",
-      "wishCount": 32889,
+      "wishCount": 32910,
       "posterPath": "https://image.tmdb.org/t/p/w500/b2TqYJgsQ8BvRI2N2UX4xyIIeDX.jpg"
+    },
+    {
+      "doubanId": 36686123,
+      "tmdbId": 1364629,
+      "title": "无名女孩",
+      "releaseDate": "2027-01-23",
+      "genres": "剧情",
+      "region": "中国大陆 / 法国",
+      "wishCount": 5414,
+      "posterPath": "https://image.tmdb.org/t/p/w500/rbnvO3nieS6amv7D00YruqRMEMd.jpg"
     },
     {
       "doubanId": 36212391,
@@ -281,7 +201,7 @@
       "releaseDate": "2027-02-06",
       "genres": "战争 / 科幻 / 灾难",
       "region": "中国大陆",
-      "wishCount": 111709,
+      "wishCount": 111842,
       "posterPath": "https://image.tmdb.org/t/p/w500/wZe7htzFzKPpYjq2co4hqsP65uh.jpg"
     },
     {
@@ -291,7 +211,7 @@
       "releaseDate": "2027-02-06",
       "genres": "剧情 / 喜剧 / 动画",
       "region": "中国大陆",
-      "wishCount": 1180,
+      "wishCount": 1206,
       "posterPath": "https://image.tmdb.org/t/p/w500/8dUnotkjEsuqgu7n7PW1FmtqeLd.jpg"
     },
     {
@@ -301,7 +221,7 @@
       "releaseDate": "2027-02-06",
       "genres": "喜剧",
       "region": "中国大陆",
-      "wishCount": 1089,
+      "wishCount": 1123,
       "posterPath": "https://image.tmdb.org/t/p/w500/3d3Vq4DcyrNdbHuxFSdrKKSpTcj.jpg"
     },
     {
@@ -311,7 +231,7 @@
       "releaseDate": "2027-03-08",
       "genres": "剧情 / 纪录片",
       "region": "中国大陆",
-      "wishCount": 1095,
+      "wishCount": 1099,
       "posterPath": "https://image.tmdb.org/t/p/w500/r7MVwtPRgYuZYDsFZhfeV8YmrA0.jpg"
     },
     {
@@ -321,8 +241,8 @@
       "releaseDate": "2027-04-03",
       "genres": "剧情 / 动作 / 犯罪",
       "region": "中国香港 / 中国大陆",
-      "wishCount": 9147,
-      "posterPath": "https://image.tmdb.org/t/p/w500/4x8I7DOtTLrQP1abvkwWep0yass.jpg"
+      "wishCount": 9281,
+      "posterPath": "https://image.tmdb.org/t/p/w500/xdtZb144ZC3QKRKiSQYRHW4rocp.jpg"
     },
     {
       "doubanId": 36829082,
@@ -331,7 +251,7 @@
       "releaseDate": "2027-04-17",
       "genres": "剧情 / 犯罪",
       "region": "中国大陆",
-      "wishCount": 783,
+      "wishCount": 789,
       "posterPath": "https://image.tmdb.org/t/p/w500/7ozLufdNbE7CWstGqcKeBM5Qa2k.jpg"
     }
   ]
