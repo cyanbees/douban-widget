@@ -1,7 +1,7 @@
 {
   "doulistId": "coming_soon",
   "title": "即将上映",
-  "updatedAt": "2027-01-01T05:07:38.544Z",
+  "updatedAt": "2027-01-02T04:39:57.038Z",
   "count": 25,
   "items": [
     {
@@ -11,7 +11,7 @@
       "releaseDate": "2027-01-06",
       "genres": "纪录片",
       "region": "中国大陆",
-      "wishCount": 291,
+      "wishCount": 345,
       "posterPath": "https://image.tmdb.org/t/p/w500/2hEYzCOLQdbm1x73Kf5BRoBUaLR.jpg"
     },
     {
@@ -21,7 +21,7 @@
       "releaseDate": "2027-01-08",
       "genres": "剧情",
       "region": "中国大陆 / 中国香港",
-      "wishCount": 10398,
+      "wishCount": 10550,
       "posterPath": "https://image.tmdb.org/t/p/w500/p3SfKD2KCQFSevpxLlQk5uY0AEP.jpg"
     },
     {
@@ -31,7 +31,7 @@
       "releaseDate": "2027-01-08",
       "genres": "动作 / 科幻 / 动画",
       "region": "中国大陆",
-      "wishCount": 1217,
+      "wishCount": 1235,
       "posterPath": "https://image.tmdb.org/t/p/w500/kCx1vs8jb4JKoDctFO3WiLvwWLt.jpg"
     },
     {
@@ -41,7 +41,7 @@
       "releaseDate": "2027-01-08",
       "genres": "动画 / 运动",
       "region": "中国大陆",
-      "wishCount": 27,
+      "wishCount": 37,
       "posterPath": "https://image.tmdb.org/t/p/w500/exStnyJ3yKfG0rlhUoFtrgrxzi9.jpg"
     },
     {
@@ -51,7 +51,7 @@
       "releaseDate": "2027-01-09",
       "genres": "喜剧 / 动作 / 奇幻",
       "region": "美国",
-      "wishCount": 8126,
+      "wishCount": 8246,
       "posterPath": "https://image.tmdb.org/t/p/w500/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg"
     },
     {
@@ -61,7 +61,7 @@
       "releaseDate": "2027-01-09",
       "genres": "儿童 / 动画 / 冒险",
       "region": "德国 / 西班牙",
-      "wishCount": 31,
+      "wishCount": 41,
       "posterPath": "https://image.tmdb.org/t/p/w500/tBmiOmyae0dZWYZCRIASKnk4r3M.jpg"
     },
     {
@@ -71,7 +71,7 @@
       "releaseDate": "2027-01-13",
       "genres": "剧情 / 爱情 / 惊悚",
       "region": "美国",
-      "wishCount": 56334,
+      "wishCount": 56395,
       "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg"
     },
     {
@@ -81,7 +81,7 @@
       "releaseDate": "2027-01-14",
       "genres": "剧情 / 爱情 / 惊悚",
       "region": "美国",
-      "wishCount": 34284,
+      "wishCount": 34310,
       "posterPath": "https://image.tmdb.org/t/p/w500/vbe6RYcew9zbIe2EPADygGwWs7B.jpg"
     },
     {
@@ -91,7 +91,7 @@
       "releaseDate": "2027-01-15",
       "genres": "剧情 / 爱情 / 惊悚",
       "region": "美国",
-      "wishCount": 30998,
+      "wishCount": 31025,
       "posterPath": "https://image.tmdb.org/t/p/w500/vOYLucRjpDz1FH2a0hewBCPTDrV.jpg"
     },
     {
@@ -101,7 +101,7 @@
       "releaseDate": "2027-01-15",
       "genres": "喜剧 / 犯罪 / 惊悚",
       "region": "美国",
-      "wishCount": 6327,
+      "wishCount": 7474,
       "posterPath": "https://image.tmdb.org/t/p/w500/npoctPRM2NtNfwarwa3FMgwi0ev.jpg"
     },
     {
@@ -111,7 +111,7 @@
       "releaseDate": "2027-01-15",
       "genres": "剧情 / 犯罪 / 悬疑",
       "region": "中国台湾",
-      "wishCount": 2371,
+      "wishCount": 2445,
       "posterPath": "https://image.tmdb.org/t/p/w500/ksCzZlbiHEPZhiJAAlMNiRgMmId.jpg"
     },
     {
@@ -121,7 +121,7 @@
       "releaseDate": "2027-01-15",
       "genres": "动作 / 犯罪 / 惊悚",
       "region": "英国",
-      "wishCount": 2276,
+      "wishCount": 2347,
       "posterPath": "https://image.tmdb.org/t/p/w500/kjMXq11Ng4VoUthyPL6OJufRSra.jpg"
     },
     {
@@ -131,7 +131,7 @@
       "releaseDate": "2027-01-15",
       "genres": "剧情 / 动作 / 武侠",
       "region": "中国大陆",
-      "wishCount": 617,
+      "wishCount": 631,
       "posterPath": "https://image.tmdb.org/t/p/w500/cfGlXuYq51NSTiomsLgiIgyETEl.jpg"
     },
     {
@@ -141,7 +141,7 @@
       "releaseDate": "2027-01-15",
       "genres": "剧情 / 运动",
       "region": "英国 / 西班牙",
-      "wishCount": 230,
+      "wishCount": 260,
       "posterPath": "https://image.tmdb.org/t/p/w500/nHwNEeajr4I5N993rM2JqLG7WSJ.jpg"
     },
     {
@@ -151,7 +151,7 @@
       "releaseDate": "2027-01-16",
       "genres": "剧情 / 儿童 / 家庭",
       "region": "美国 / 中国香港",
-      "wishCount": 326883,
+      "wishCount": 326941,
       "posterPath": "https://image.tmdb.org/t/p/w500/zIcdHTMML8PSyrOQXFqASW3DOHj.jpg"
     },
     {
@@ -161,7 +161,7 @@
       "releaseDate": "2027-01-19",
       "genres": "儿童 / 奇幻 / 家庭",
       "region": "中国大陆",
-      "wishCount": 126,
+      "wishCount": 127,
       "posterPath": "https://image.tmdb.org/t/p/w500/1kMyMnrYkzecrdwUaK4GGMHw3ac.jpg"
     },
     {
@@ -171,7 +171,7 @@
       "releaseDate": "2027-01-21",
       "genres": "剧情 / 爱情 / 惊悚",
       "region": "美国",
-      "wishCount": 28184,
+      "wishCount": 28209,
       "posterPath": "https://image.tmdb.org/t/p/w500/lKqnD6PxYiACOWniWhL9HMqrtYc.jpg"
     },
     {
@@ -181,7 +181,7 @@
       "releaseDate": "2027-01-22",
       "genres": "剧情 / 爱情 / 惊悚",
       "region": "美国",
-      "wishCount": 32934,
+      "wishCount": 32960,
       "posterPath": "https://image.tmdb.org/t/p/w500/b2TqYJgsQ8BvRI2N2UX4xyIIeDX.jpg"
     },
     {
@@ -191,7 +191,7 @@
       "releaseDate": "2027-01-23",
       "genres": "剧情",
       "region": "中国大陆 / 法国",
-      "wishCount": 5593,
+      "wishCount": 5665,
       "posterPath": "https://image.tmdb.org/t/p/w500/rbnvO3nieS6amv7D00YruqRMEMd.jpg"
     },
     {
@@ -201,7 +201,7 @@
       "releaseDate": "2027-02-06",
       "genres": "战争 / 科幻 / 灾难",
       "region": "中国大陆",
-      "wishCount": 112081,
+      "wishCount": 112286,
       "posterPath": "https://image.tmdb.org/t/p/w500/wZe7htzFzKPpYjq2co4hqsP65uh.jpg"
     },
     {
@@ -211,7 +211,7 @@
       "releaseDate": "2027-02-06",
       "genres": "剧情 / 喜剧 / 动画",
       "region": "中国大陆",
-      "wishCount": 1236,
+      "wishCount": 1266,
       "posterPath": "https://image.tmdb.org/t/p/w500/8dUnotkjEsuqgu7n7PW1FmtqeLd.jpg"
     },
     {
@@ -221,7 +221,7 @@
       "releaseDate": "2027-02-06",
       "genres": "喜剧",
       "region": "中国大陆",
-      "wishCount": 1154,
+      "wishCount": 1192,
       "posterPath": "https://image.tmdb.org/t/p/w500/3d3Vq4DcyrNdbHuxFSdrKKSpTcj.jpg"
     },
     {
@@ -231,7 +231,7 @@
       "releaseDate": "2027-03-08",
       "genres": "剧情 / 纪录片",
       "region": "中国大陆",
-      "wishCount": 1119,
+      "wishCount": 1125,
       "posterPath": "https://image.tmdb.org/t/p/w500/r7MVwtPRgYuZYDsFZhfeV8YmrA0.jpg"
     },
     {
@@ -241,7 +241,7 @@
       "releaseDate": "2027-04-03",
       "genres": "剧情 / 动作 / 犯罪",
       "region": "中国香港 / 中国大陆",
-      "wishCount": 9374,
+      "wishCount": 9489,
       "posterPath": "https://image.tmdb.org/t/p/w500/xdtZb144ZC3QKRKiSQYRHW4rocp.jpg"
     },
     {
@@ -251,7 +251,7 @@
       "releaseDate": "2027-04-17",
       "genres": "剧情 / 犯罪",
       "region": "中国大陆",
-      "wishCount": 796,
+      "wishCount": 804,
       "posterPath": "https://image.tmdb.org/t/p/w500/7ozLufdNbE7CWstGqcKeBM5Qa2k.jpg"
     }
   ]
